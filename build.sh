@@ -3,7 +3,7 @@
 set -ouex pipefail
 
 dnf5 -y install dnf5-plugins
-dnf5 -y install zsh neovim ripgrep fd-find just tmux gcc make tree-sitter-cli uv
+dnf5 -y install zsh neovim ripgrep fd-find just tmux gcc make tree-sitter-cli uv cargo
 
 dnf5 -y copr enable claaj/typst
 dnf5 -y copr enable atim/starship
